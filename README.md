@@ -245,7 +245,7 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 ## 👥 Contributors
 
-- [Muhammed Nemathullah khan](https://github.com/Nemathullahkhan)
+- [Sunil Kumar Yadav](https://github.com/Sunil7932)
 
 ## 🙏 Acknowledgements
 - OpenAI for AI capabilities
